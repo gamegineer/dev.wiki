@@ -8,35 +8,25 @@ Many of the development tools used by Gamegineer are not stored in version contr
 
 ### Java SE JDK
 
-Install version 1.8.0_60 of the [Java SE 8 JDK](http://www.oracle.com/technetwork/java/javase/overview/index.html). The JDK is required for most everything in the development process, including building and testing the software. 
+Install version 1.8.0_121 of the [Java SE 8 JDK](http://www.oracle.com/technetwork/java/javase/overview/index.html). The JDK is required for most everything in the development process, including building and testing the software. 
 
 ### Eclipse IDE
 
-Install version 4.5.0 of the [Eclipse IDE for Eclipse Committers](http://www.eclipse.org/). Gamegineer is a collection of [OSGi](http://www.osgi.org/) bundles built on the Eclipse Equinox OSGi core framework. The Eclipse IDE provides the tools necessary to build such OSGi bundles. 
+Install version Neon.2 of the [Eclipse for RCP and RAP Developers](http://www.eclipse.org/). Gamegineer is a collection of [OSGi](http://www.osgi.org/) bundles built on the Eclipse Equinox OSGi core framework. The Eclipse IDE provides the tools necessary to build such OSGi bundles. 
 
-_It is expected that any version of the Eclipse IDE later than 4.5.0 can be used as a development environment as long as the developer properly sets the target platform for their Eclipse IDE workspace._
+_It is expected that any version of the Eclipse IDE later than Neon.2 can be used as a development environment as long as the developer properly sets the target platform for their Eclipse IDE workspace._
 
 #### Execution Environment Descriptions
 
 Install the latest execution environment descriptions for the version of Eclipse you are using. See the [Eclipse wiki](http://wiki.eclipse.org/Execution_Environments) for installation instructions. 
 
-### Ant
-
-Install version 1.9.6 of [Apache Ant](http://ant.apache.org/). Ant is used to implement portions of the build process. 
-
 ### Maven
 
-Install version 3.3.3 of [Apache Maven](http://maven.apache.org/). Maven is used to implement portions of the build process. 
-
-#### Maven Integration for Eclipse
-
-Install version 1.6.x of Maven Integration for Eclipse (m2e). m2e allows you to run the Maven build process from within Eclipse so you get the same results regardless of whether you build from the command line or from the IDE. 
-
-Refer to the [m2e downloads page](https://www.eclipse.org/m2e/m2e-downloads.html) for the correct p2 repository URL used to install the software from within Eclipse if the above version is not available from the corresponding Eclipse releases repository.
+Install version 3.3.9 of [Apache Maven](http://maven.apache.org/). Maven is used to implement portions of the build process. 
 
 ### Git
 
-Install version 2.5.x of the [Git client](http://git-scm.com/). A Git client is required for the developer to access the Gamegineer version control repository.
+Install version 2.11.x of the [Git client](http://git-scm.com/). A Git client is required for the developer to access the Gamegineer version control repository.
 
 ## Configuration
 
